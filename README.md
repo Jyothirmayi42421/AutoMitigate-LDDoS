@@ -109,7 +109,7 @@ The uncertainty-constrained proximal policy optimization (UC-PPO) agent makes a 
 
 A separate model estimates how much legitimate workload an action might reject. A conformal correction adjusts this estimate before the policy chooses an action. The default 5% budget applies to predicted loss. Actual loss can exceed it, particularly when demand changes.
 
-See [Methodology and Assumptions](docs/methodology.md) for the scoring rules, simulator design and baseline adaptations.
+See (docs/methodology.md) for the scoring rules, simulator design and baseline adaptations.
 
 ---
 
@@ -122,11 +122,11 @@ Download the flow CSVs separately. Keep the two collections in different directo
 | [LDDoS 2025](https://data.mendeley.com/datasets/hgv6c8j7b7/1) in `data/raw/primary/` | Train, calibrate and test the detector. Build workload profiles for simulation. |
 | [HLD-DDoSDN 2024](https://sites.google.com/view/hld-ddosdn-datasets/home) in `data/raw/external/` | Evaluate transfer to a separate collection with the detector frozen. |
 
-Read the [Data Preparation Guide](docs/data.md) before training.
+Read the (docs/data.md) before training.
 
 Verify labels, feature units, session boundaries and timestamps. The default configuration uses pointwise detection when chronology is unverified and skips temporal mitigation.
 
-Use [verified.yaml](configs/verified.yaml) only when its time and duration settings match your files.
+Use (configs/verified.yaml) only when its time and duration settings match your files.
 
 ### Audit the Inputs Before Training
 
@@ -185,10 +185,3 @@ Per-seed plots are available in `figures/` as PNG and PDF files.
 
 ---
 
-## Verification and Reuse
-
-The CPU test suite passed all 17 tests on Python 3.12. The demo uses generated data. Full public-dataset experiments remain unverified.
-
-See the [Verification Record](docs/verification.md) for test coverage and the [License](LICENSE) for reuse terms.
-
-Cite the original datasets when publishing results.
