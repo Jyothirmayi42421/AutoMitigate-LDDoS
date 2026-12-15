@@ -5,7 +5,7 @@ AutoMitigate-LDDoS is a Python framework for studying how to detect low-rate dis
 
 **Scope:** The framework reads recorded flow data and evaluates defensive actions in a simulated enterprise network. It does not capture traffic or change live network settings.
 
----
+--- 
 
 ## Quick Start
 
