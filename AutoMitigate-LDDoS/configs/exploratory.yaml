@@ -1,0 +1,7 @@
+# Only use after auditing chronology and timestamp units.
+# Weaker exploratory split if independent sessions are unavailable.
+verified_time: true
+allow_blocks: true
+time_format: mixed
+time_unit: s
+units_to_s: 0.000001

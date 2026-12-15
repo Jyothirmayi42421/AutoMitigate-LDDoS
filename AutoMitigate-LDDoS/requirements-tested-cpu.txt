@@ -1,0 +1,12 @@
+# Python 3.12 on Linux x86_64. Direct dependencies used during checks.
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+scikit-learn==1.8.0
+torch==2.15.0+cpu
+gymnasium==1.4.0
+xgboost-cpu==3.4.1
+matplotlib==3.10.8
+PyYAML==6.0.3
+pytest==9.2.0

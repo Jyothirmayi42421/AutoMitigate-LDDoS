@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite the associated research manuscript and both dataset sources when using this implementation."
+title: "AutoMitigate-LDDoS"
+version: 1.0.0
+type: software
+authors:
+  - name: "AutoMitigate-LDDoS contributors"

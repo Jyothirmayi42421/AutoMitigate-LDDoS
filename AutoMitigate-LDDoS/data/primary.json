@@ -1,0 +1,47 @@
+{
+  "Benign.csv": [
+    "https://data.mendeley.com/public-files/datasets/hgv6c8j7b7/files/4c4b3941-4189-4497-8412-ba18a2a7291d/file_downloaded",
+    "7b072ebf9fad5724c57954aaa83041c9724bf83c2b9e658da6223589ca6bc4b0",
+    201041791
+  ],
+  "README.md": [
+    "https://data.mendeley.com/public-files/datasets/hgv6c8j7b7/files/df1b371b-b7c0-4ae0-80d4-9eb4c4a04c7f/file_downloaded",
+    "4c3854e216b729af8a9828cd7f2873690d00d63f8427f825fd0ddb9aca747b0f",
+    8122
+  ],
+  "slow_http_request_h7_Flow.csv": [
+    "https://data.mendeley.com/public-files/datasets/hgv6c8j7b7/files/0122d854-f193-4196-9413-1717092217ca/file_downloaded",
+    "8387309f05a0d23dd494236b24d29d42b0cc53330db29b84b02f5c0e70669e98",
+    12329409
+  ],
+  "slow_http_request_h8_Flow.csv": [
+    "https://data.mendeley.com/public-files/datasets/hgv6c8j7b7/files/df2b7e4b-01e3-440d-824a-adaeb38dda88/file_downloaded",
+    "459ab2a54cd470f2cebc3b8382a6bee371568632a021ec3b121d5412ab025fb6",
+    13448911
+  ],
+  "slow_syn_flood_h7_Flow.csv": [
+    "https://data.mendeley.com/public-files/datasets/hgv6c8j7b7/files/918c5930-24ae-426d-90d6-1f495ebe67d8/file_downloaded",
+    "8359b3798b397257e01647edc0b1dda149fd94ad6996c2a167af5cb1087d8ffd",
+    8895901
+  ],
+  "slow_syn_flood_h8_Flow.csv": [
+    "https://data.mendeley.com/public-files/datasets/hgv6c8j7b7/files/37433710-1290-4aa0-ba1f-18f30166552e/file_downloaded",
+    "470a5a83221953b81600a95332b45392afa87ab5dd62201080e1c36fe5d79b3c",
+    9628921
+  ],
+  "slow_udp_h7_Flow.csv": [
+    "https://data.mendeley.com/public-files/datasets/hgv6c8j7b7/files/bab713c7-b532-4015-b6fa-b29f51096151/file_downloaded",
+    "070206d8cadab110c2c0825f185b008c2cc4a2a0dd985ed37a3619101ff1b057",
+    26845497
+  ],
+  "slowloris_h7_Flow.csv": [
+    "https://data.mendeley.com/public-files/datasets/hgv6c8j7b7/files/c42b4f3c-d513-496c-a0a3-02cf93dbfe46/file_downloaded",
+    "c042446fbcb8132d819b9535434328eebfbfafd676c4a05e47b995000abc2e1b",
+    12355843
+  ],
+  "slowloris_h8_Flow.csv": [
+    "https://data.mendeley.com/public-files/datasets/hgv6c8j7b7/files/2e9a5fe0-933c-43bd-ad8a-19ad84b2f138/file_downloaded",
+    "0c4132de64deb5ddd8511b7084e544d002483f804c38f9e58cd1eab22d0a92e6",
+    13404738
+  ]
+}

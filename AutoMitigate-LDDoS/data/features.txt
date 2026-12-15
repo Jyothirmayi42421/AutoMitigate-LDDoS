@@ -1,0 +1,23 @@
+Flow Duration
+Total Fwd Packets
+Total Bwd Packets
+Total Length of Fwd Packets
+Total Length of Bwd Packets
+Fwd Packet Length Mean
+Bwd Packet Length Mean
+Flow Bytes/s
+Flow Packets/s
+Flow IAT Mean
+Flow IAT Std
+Flow IAT Max
+Flow IAT Min
+Fwd IAT Mean
+Bwd IAT Mean
+SYN Flag Count
+ACK Flag Count
+FIN Flag Count
+PSH Flag Count
+Average Packet Size
+Init Win Bytes Forward
+Active Mean
+Idle Mean
